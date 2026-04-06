@@ -1,3 +1,4 @@
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TemiOyee/Trading-Agent/blob/main/DQN_Trading_Agent_Demo.ipynb)
 # DQN Trading Agent
 
 **500 training episodes. $10,000 simulated portfolio. One Deep Q-Network making every decision.**
